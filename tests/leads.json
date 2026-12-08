@@ -1,0 +1,252 @@
+[
+  {
+    "id": "sales-1",
+    "text": "Пришлите цену лицензии на два года",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-2",
+    "text": "Подберите тариф и укажите стоимость для филиала",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-3",
+    "text": "Нужен прайс и условия закупки",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-4",
+    "text": "Хотим заказать демонстрацию продукта",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-5",
+    "text": "Сколько стоит год подписки для команды",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-6",
+    "text": "Запрашиваем коммерческое предложение и цену",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-7",
+    "text": "Планируем купить лицензии на отдел",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-8",
+    "text": "Как оформить заказ на продукт",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-9",
+    "text": "Хотим купить, подскажите стоимость",
+    "expected": "sales"
+  },
+  {
+    "id": "sales-10",
+    "text": "Заинтересовала корпоративная подписка, пришлите тариф",
+    "expected": "sales"
+  },
+  {
+    "id": "support-1",
+    "text": "Ошибка входа в личный кабинет",
+    "expected": "support"
+  },
+  {
+    "id": "support-2",
+    "text": "После обновления приложение зависает",
+    "expected": "support"
+  },
+  {
+    "id": "support-3",
+    "text": "Кнопка отправки файла не работает",
+    "expected": "support"
+  },
+  {
+    "id": "support-4",
+    "text": "Постоянный сбой загрузки отчёта",
+    "expected": "support"
+  },
+  {
+    "id": "support-5",
+    "text": "Сломалась интеграция и пропали данные",
+    "expected": "support"
+  },
+  {
+    "id": "support-6",
+    "text": "Не могу войти после смены пароля",
+    "expected": "support"
+  },
+  {
+    "id": "support-7",
+    "text": "Приложение падает при открытии настроек",
+    "expected": "support"
+  },
+  {
+    "id": "support-8",
+    "text": "Ошибка загрузки, помогите исправить",
+    "expected": "support"
+  },
+  {
+    "id": "support-9",
+    "text": "Почините сбой в интерфейсе аккаунта",
+    "expected": "support"
+  },
+  {
+    "id": "support-10",
+    "text": "Не работает кнопка в кабинете",
+    "expected": "support"
+  },
+  {
+    "id": "billing-1",
+    "text": "Верните деньги за двойное списание",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-2",
+    "text": "Нужен акт сверки за март",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-3",
+    "text": "Пришлите чек после платежа",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-4",
+    "text": "Списали оплату дважды, оформите возврат",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-5",
+    "text": "Не пришла квитанция за оплату",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-6",
+    "text": "Оплатили заказ, пришлите счёт-фактуру и акт",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-7",
+    "text": "Карта отклонила платеж",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-8",
+    "text": "После оплаты подписки нужен чек",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-9",
+    "text": "Запрос на возврат средств по платежу",
+    "expected": "billing"
+  },
+  {
+    "id": "billing-10",
+    "text": "Повторное списание с карты, отмените",
+    "expected": "billing"
+  },
+  {
+    "id": "partnership-1",
+    "text": "Предлагаем совместный вебинар и партнёрство",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-2",
+    "text": "Как стать дилером по вашей партнёрской программе",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-3",
+    "text": "Интересует реферальная программа и сотрудничество",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-4",
+    "text": "Хотим сотрудничать как агентство",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-5",
+    "text": "Предложение совместного проекта для партнёров",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-6",
+    "text": "Рассмотрим договор о сотрудничестве",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-7",
+    "text": "Хотим обсудить партнёрскую программу и вознаграждение",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-8",
+    "text": "Ищем партнёра по реселлингу",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-9",
+    "text": "Приглашаем к сотрудничеству в совместном проекте",
+    "expected": "partnership"
+  },
+  {
+    "id": "partnership-10",
+    "text": "Обсудим договор для дилера и условия сотрудничества",
+    "expected": "partnership"
+  },
+  {
+    "id": "review-1",
+    "text": "Здравствуйте, перезвоните",
+    "expected": "review"
+  },
+  {
+    "id": "review-2",
+    "text": "У меня вопрос по вчерашнему разговору",
+    "expected": "review"
+  },
+  {
+    "id": "review-3",
+    "text": "Привет! Кто у вас отвечает за это?",
+    "expected": "review"
+  },
+  {
+    "id": "review-4",
+    "text": "Свяжитесь со мной срочно",
+    "expected": "review"
+  },
+  {
+    "id": "review-5",
+    "text": "Пожалуйста, проверьте перед встречей",
+    "expected": "review"
+  },
+  {
+    "id": "review-6",
+    "text": "Нужна помощь, подробности позже",
+    "expected": "review"
+  },
+  {
+    "id": "review-7",
+    "text": "Я написал и жду ответа",
+    "expected": "review"
+  },
+  {
+    "id": "review-8",
+    "text": "Не могу определиться",
+    "expected": "review"
+  },
+  {
+    "id": "review-9",
+    "text": "Скажите, что делать дальше",
+    "expected": "review"
+  },
+  {
+    "id": "review-10",
+    "text": "Есть вопрос по ситуации",
+    "expected": "review"
+  }
+]

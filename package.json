@@ -1,0 +1,11 @@
+{
+  "name": "ai-lead-intake-n8n",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/service.mjs",
+    "test": "node --test",
+    "benchmark": "node tests/benchmark.mjs"
+  }
+}
