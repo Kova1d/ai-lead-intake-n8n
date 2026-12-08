@@ -29,9 +29,11 @@ jobs:
           npm start > "$RUNNER_TEMP/lead-service.log" 2>&1 &
           docker run -d --name lead-intake-n8n "${options[@]}" "$image" start
           trap 'docker logs lead-intake-n8n; cat "$RUNNER_TEMP/lead-service.log"' EXIT
+          webhook=http://127.0.0.1:5678/webhook/lead-intake
+          payload='{"id":"ci-readiness","text":"Пришлите чек за оплату"}'
           for i in {1..60}; do
-            if curl --fail --silent http://127.0.0.1:5678/healthz/readiness >/dev/null; then break; fi
+            if curl --fail --silent --max-time 5 -H 'Content-Type: application/json' -d "$payload" "$webhook" >/dev/null; then break; fi
             sleep 2
           done
-          curl --fail --silent http://127.0.0.1:5678/healthz/readiness
+          curl --fail-with-body --show-error --silent --max-time 5 -H 'Content-Type: application/json' -d "$payload" "$webhook"
           npm run benchmark
